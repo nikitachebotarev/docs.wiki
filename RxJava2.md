@@ -21,14 +21,14 @@
 
 ### Factory methods
 * just
-* fromArray
-* fromIterable
-* fromCallable
-* fromAction
+* fromArray (Signals the elements of the given array and then completes the sequence.)
+* fromIterable (Signals the items from a java.lang.Iterable source (such as Lists, Sets or Collections or custom Iterables) and then completes the sequence.)
+* fromCallable (When a consumer subscribes, the given java.util.concurrent.Callable is invoked and its returned value (or thrown exception) is relayed to that consumer.)
+* fromAction (When a consumer subscribes, the given io.reactivex.function.Action is invoked and the consumer completes or receives the exception the Action threw.)
 * fromRunnable
-* fromFuture
+* fromFuture (Given a pre-existing, already running or already completed java.util.concurrent.Future, wait for the Future to complete normally or with an exception in a blocking fashion and relay the produced value or exception to the consumers.)
 * from{reactiveType}
-* generate
+* generate (Creates a cold, synchronous and stateful generator of values.)
 * create (Construct a safe reactive type instance which when subscribed to by a consumer, runs an user-provided function and provides a type-specific Emitter for this function to generate the signal(s) the designated business logic requires. This method allows bridging the non-reactive, usually listener/callback-style world, with the reactive world.)
 * defer (Calls an user-provided java.util.concurrent.Callable when a consumer subscribes to the reactive type so that the Callable can generate the actual reactive instance to relay signals from towards the consumer. defer allows:associating a per-consumer state with such generated reactive instances, allows executing side-effects before an actual/generated reactive instance gets subscribed to,
 turn hot sources (i.e., Subjects and Processors) into cold sources by basically making those hot sources not exist until a consumer subscribes.)
