@@ -48,15 +48,16 @@ turn hot sources (i.e., Subjects and Processors) into cold sources by basically 
 The default implementation's Scheduler.scheduleDirect(Runnable) methods execute the tasks on the current thread without any queueing and the timed overloads use blocking sleep as well.
 Note that this scheduler can't be reliably used to return the execution of tasks to the "main" thread. Such behavior requires a blocking-queueing scheduler currently not provided by RxJava itself but may be found in external libraries.)
 ### Operators
-* Async
-* Blocking
-* Combining 
-* Conditional & Boolean
-* Connectable
-* Creation
-* Error management
-* Filtering
-* Mathematical and Aggregate
-* Parallel flows
-* String 
-* Transformation
+* Async (fromAction, fromCallable, fromRunnable)
+* Blocking (forEach, first, firstOrDefault, last, lastOrDefault, latest, single)
+* Combining (combineLatest, merge, mergeDelayError, startWith, switchOnNext, zip)
+* Conditional & Boolean (amb, defaultIfEmpty, skipUntil, skipWhile, takeUntil, takeWhile)
+* Connectable (connect, publish, replay, refcount)
+* Creation (factory methods)
+* Error management (doOnError, onErrorComplete, onErrorResumeNext, onErrorReturn, onErrorRetrunItem, onExceptionResumeNext, retry, retryUntil, retryWhen)
+* Filtering (debounce, distinct, distinctUntilChanged, elementAt, elementAtOrError, filter, first, firstElement, firstOrError, ignoreElement, ignoreElements, last, lastElement, lastOrError, ofType, sample, skip, skipLast, take, takeLast, throttleFirst, throttleLast, throttleLatest, throttleWithTimeout, timeout)
+* Mathematical and Aggregate (averageDouble, averageFloat, max, min, sumDouble, sumFloat, sumInt, sumLong, countreduce, reduceWith, collect, collectInto, toList, toSortedList, toMap, toMultimap)
+* Parallel flows (parallel, runOn, sequential)
+* String (byLine, decode, encode, from, join, split, stringConcat)
+* Transformation (buffer, cast, concatMap, concatMapCompletable, concatMapCompletableDelayError, concatMapDelayError, concatMapEager, concatMapEagerDelayError, concatMapIterable, concatMapMaybe, concatMapMaybeDelayError, concatMapSingle, concatMapSingleDelayError, flatMap, flatMapCompletable, flatMapIterable, flatMapMaybe, flatMapObservable, flatMapPublisher, flatMapSingle, flatMapSingleElement, flattenAsFlowable, flattenAsObservable, groupBy, map, scan, switchMap, window)
+* Utility (other)
