@@ -1,20 +1,33 @@
 ### Object methods
-###
+* getClass
+* hashCode
+* equals
+* clone
+* toString
+* wait
+* notify
+* notifyAll
+* finalize
 ### References
 * Strong
 * Weak
 * Soft
 * Phantom
-### Multithreding
-* Thread
-* Executor
 ### Wildcard
 * Upper bounded <? extends Number> (erases to Number)
 * Lower bounded <? super Integer> (erases to Number)
 * Unbounded <?> (erases to Object)
 ### Collections
-ArrayList
-LinkedList
+* ArrayList
+* LinkedList
+* HashSet
+* LinkedHashSet
+* TreeSet
+* PriorityQueue
+* ArrayDeque
+* HashMap
+* LinkedHashMap
+* TreeMap
 ### Concurrent collections
 * CopyOnWriteArrayList
 * ConcurrentSkipListSet
@@ -40,6 +53,9 @@ LinkedList
 * Exchanger
 * ForkJoinTask
 * Phaser
+### Executors
+* ThreadPoolExecutor (An ExecutorService that executes each submitted task using one of possibly several pooled threads, normally configured using Executors factory methods.)
+* ScheduledThreadPoolExecutor (A ThreadPoolExecutor that can additionally schedule commands to run after a given delay, or to execute periodically.)
 ### Dalvik GC 
 * Если приближается к лимиту по heap очищает young generation, concurrent, preserving
 * Угроза OutOfMemoryError очищает все generation, синхронно, non-preserving
