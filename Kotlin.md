@@ -25,8 +25,8 @@ copy())
 * Coroutines
 
 ### Scope functions
-also (It'll return the object it was invoked on, which makes it handy when we want to generate some side logic on a call chain.)
-aply (Apply is just like also, but with an implicit this)
-let (Simply put, a transformation function takes a source of one type and returns a target of another type.)
-run (Run is just like let, but with an implicit this)
-with (It's like run in that it has an implicit this, but it's not an extension method.)
+* also (It'll return the object it was invoked on, which makes it handy when we want to generate some side logic on a call chain.)
+* aply (Apply is just like also, but with an implicit this)
+* let (Simply put, a transformation function takes a source of one type and returns a target of another type.)
+* run (Run is just like let, but with an implicit this)
+* with (It's like run in that it has an implicit this, but it's not an extension method.)
