@@ -24,3 +24,6 @@
 * If bucket is less than 70% or 75% utilization, it will get collected and the objects in there will be moved to another bucket.
 * Bump-the-pointer - when a bucket is given to a thread, it looks up if the new object fits in the remaining space between the pointer and the end of the bucket. If yes, the new object is allocated and the pointer updated with the address of the new object.
 * Generational part of the GC was removed, loosing all of that advantages.
+
+### ART (Android 10)
+* Generational GC is back again! Along with all the features of the Oreo version, bringing an even faster Garbage Collector than before.
