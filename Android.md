@@ -3,6 +3,14 @@
 * singleTop (If an instance of the activity already exists at the top of the target task, the system routes the intent to that instance through a call to its onNewIntent() method, rather than creating a new instance of the activity.)
 * singleTask (The system creates the activity at the root of a new task and routes the intent to it. However, if an instance of the activity already exists, the system routes the intent to existing instance through a call to its onNewIntent() method, rather than creating a new one.)
 * singleInstance (Same as "singleTask", except that the system doesn't launch any other activities into the task holding the instance. The activity is always the single and only member of its task.)
+### Intent flags
+* FLAG_ACTIVITY_NEW_TASK (singleTask)
+* FLAG_ACTIVITY_SINGLE_TOP (singleTop)
+* FLAG_ACTIVITY_CLEAR_TOP (Instead of launching a new instance of that activity, all of the other activities on top of it are destroyed and this intent is delivered to the resumed instance of the activity)
+### Back stack attributes
+* alwaysRetainTaskState (The task retains all activities in its stack even after a long period.)
+* clearTaskOnLaunch (The task always removes all activities (except root activity) after user leaves, even after a leaving the task for only a moment.)
+* finishOnTaskLaunch (Like clearTaskOnLaunch but only for current activity)
 ### Activity lifecycle
 * onCreate (This method receives the parameter savedInstanceState, which is a Bundle object containing the activity's previously saved state. If the activity has never existed before, the value of the Bundle object is null.)
 * onStart (The onStart() call makes the activity visible to the user, as the app prepares for the activity to enter the foreground and become interactive. )
