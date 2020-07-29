@@ -17,7 +17,7 @@
 ### ART (Nougat)
 * Rewrite the entire Garbage Collector allocations in Assembly code, allowing the allocations to be 10 times faster than KitKat.
 
-### ART (Nougat)
+### ART (Oreo)
 * GC heap compacts always necessary, even in the foreground.
 * GC can compact more often the heap of the applications that are always in foreground, like System Services, Play Services, SystemUI.
 * Concurrent Compaction is GC divide the heap into “buckets” (e.g. 256k). When a thread needs memory, the GC gives that thread a “bucket” to allocate the objects. So, the thread can allocate or collect the objects in that bucket, avoiding to lock the entire system to do the work.
