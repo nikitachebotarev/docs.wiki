@@ -1,9 +1,7 @@
 ### Dalvik (KitKat), when triggered?
-* When an allocation fails. 
-* When the size of the heap hits some soft limit. 
-* When a GC was explicitly requested
-
-### Dalvik (KitKat), Concurrent Mark-And-Sweep
+* Triggered when an allocation fails. 
+* Triggered when the size of the heap hits some soft limit. 
+* Triggered when a GC was explicitly requested
 * FIND ROOT SETS: The GC pauses all the threads in the system to find the root sets. “Root sets” are typically local variables, threads, static variables.
 * MARK REACHABLE OBJECTS (I): In this phase, the GC marks all the root sets found in the previous phase as reachable, letting the unreachable objects to be collected later. This phase is concurrent. This means that your app is running again, and can allocate new objects.
 * MARK REACHABLE OBJECTS (II): When a new allocation happens, the GC needs to find all the root sets again, which means pausing all your threads again. This phase is not concurrent so your application start to have little “pauses” that feels like the phone is doing a lot of heavy work.
