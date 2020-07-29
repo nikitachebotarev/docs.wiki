@@ -1,4 +1,4 @@
-### Activity flags
+### Activity launch modes
 * standart (Default. The system always creates a new instance of the activity in the target task and routes the intent to it.)
 * singleTop (If an instance of the activity already exists at the top of the target task, the system routes the intent to that instance through a call to its onNewIntent() method, rather than creating a new instance of the activity.)
 * singleTask (The system creates the activity at the root of a new task and routes the intent to it. However, if an instance of the activity already exists, the system routes the intent to existing instance through a call to its onNewIntent() method, rather than creating a new one.)
