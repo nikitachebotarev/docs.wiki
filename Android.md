@@ -59,8 +59,6 @@ WorkRequest (The base class for specifying parameters for work that should be en
 * 6.0 Runtime Permissions, Doze and App Standby
 * 8.0 Picture-in-Picture mode, Fonts in XML, Autosizing TextView, Multi-display support
 * 10.0 Dark Theme, Gesture navigation
-### ART and JIT
+### AOT, JIT
 * Ahead of time (AOT) (At install time, ART compiles apps using the on-device dex2oat tool. This utility accepts DEX files as input and generates a compiled app executable for the target device.)
-* GC (One GC pause instead of two. Parallelized processing during the remaining GC pause. Collector with lower total GC time for the special case of cleaning up recently-allocated, short-lived objects. Improved garbage collection ergonomics, making concurrent garbage collections more timely, which makes GC_FOR_ALLOC events extremely rare in typical use cases. Compacting GC to reduce background memory usage and fragmentation.)
 * JIT (JIT stands for "Just In Time," and we use it to describe a Dalvik JIT compiler, which was added to Android with the 2.2 release.  It compiles bytecode into native machine code at runtime.  Essentially it takes the code for an app, analyzes it and converts it into something that runs faster.  It does all this while the application is running, and that's where the "just in time" tag comes from.  The JIT compiler designed for Android also can do this with a very short "warm up" time, meaning it doesn't take very long to analyze the code before it starts working.  It stores information in a cache in your phone's RAM, which means it's not an ideal solution for devices with low memory. )
-
