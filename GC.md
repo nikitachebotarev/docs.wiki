@@ -1,4 +1,4 @@
-### Dalvik (KitKat), when triggered?
+### Dalvik (KitKat)
 * Triggered when an allocation fails. 
 * Triggered when the size of the heap hits some soft limit. 
 * Triggered when a GC was explicitly requested
