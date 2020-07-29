@@ -17,3 +17,12 @@
 * Objects are classified into “generations”, based in the expected life and size of the object. The objects are inserted into the “Young generation” first. When an object stays active long enough, it can be promoted to an older generation, followed by a permanent generation. Each heap generation have their own dedicated upper limit on the amount of memory that objects there can occupy. When a generation is reaching that limit, the system fires a garbage collection in that generation. This allow the GC to save a lot of time during allocations, because it tries to free up space collecting generation by generation and only if necessary.
 
 ### ART (Nougat)
+* Rewrite the entire Garbage Collector allocations in Assembly code, allowing the allocations to be 10 times faster than KitKat.
+
+### ART (Nougat)
+* GC heap compacts always necessary, even in the foreground.
+* GC can compact more often the heap of the applications that are always in foreground, like System Services, Play Services, SystemUI.
+* Concurrent Compaction is GC divide the heap into “buckets” (e.g. 256k). When a thread needs memory, the GC gives that thread a “bucket” to allocate the objects. So, the thread can allocate or collect the objects in that bucket, avoiding to lock the entire system to do the work.
+* If bucket is less than 70% or 75% utilization, it will get collected and the objects in there will be moved to another bucket.
+* Bump-the-pointer - when a bucket is given to a thread, it looks up if the new object fits in the remaining space between the pointer and the end of the bucket. If yes, the new object is allocated and the pointer updated with the address of the new object.
+* Generational part of the GC was removed, loosing all of that advantages.
