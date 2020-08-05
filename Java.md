@@ -69,6 +69,10 @@ This class implements a concurrent variant of SkipLists providing expected avera
 ### Executors
 * ThreadPoolExecutor (An ExecutorService that executes each submitted task using one of possibly several pooled threads, normally configured using Executors factory methods.)
 * ScheduledThreadPoolExecutor (A ThreadPoolExecutor that can additionally schedule commands to run after a given delay, or to execute periodically.)
+### Serializable, Externalizable, Parcelable
+* Serializable (pass the responsibility of serialization to JVM and it’s default algorithm, it is marker interface and doesn't contain any method)
+* Externalizable (saving and restoring the object state through writeExternal(ObjectOutput), readExternal(ObjectInput))
+* Parcelable (Interface for classes whose instances can be written to and restored from a Parcel. Classes implementing the Parcelable interface must also have a non-null static field called CREATOR of a type that implements the Parcelable.Creator interface.)
 ### Annotation processor
 * отрабатывает в compile time
 * наследуется от AbstractProcessor
