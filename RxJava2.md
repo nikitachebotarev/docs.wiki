@@ -1,6 +1,6 @@
 ### Observables
 * Observable, Observer(onNext, onError, onComplete, onSubscribe)
-* Flowable, backpressure strategies(drop, buffer, latest)
+* Flowable, backpressure strategies(drop, buffer, latest), Subscriber(onSubscribe(Subscription), onNext(T), onError(Throwable), onComplete())
 * Single, SingleObserver(onSucess, onError, onSubscribe)
 * Maybe, MaybeObserver(onSuccess, onError, onComplete, onSubscribe)
 * Completable, CompletableObserver(onComplete, onError, onSubscribe)
