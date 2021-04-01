@@ -30,3 +30,9 @@ copy())
 * let (Simply put, a transformation function takes a source of one type and returns a target of another type.)
 * run (Run is just like let, but with an implicit this)
 * with (It's like run in that it has an implicit this, but it's not an extension method.)
+
+### Coroutines
+* Launch: start a coroutine in the background and keep working.
+* Async: perform an asynchronous operation and return a deferred object. We can call await on the deferred value in order to wait and get the result.
+* RunBlocking: this blocks the current thread and waits for the coroutine to finish execution.
+* Dispatchers: Default(It uses a common pool of shared background threads), IO(uses a shared pool of on-demand created threads and is designed for offloading of IO-intensive blocking operations), Unconfined
