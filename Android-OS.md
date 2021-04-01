@@ -7,6 +7,10 @@
 * Visible process (activity which onPause() method has been called, service that is running through startForeground(), hosting a service that the system is using for a particular feature that the user is aware, such as a live wallpaper, input method service, etc.)
 * Service process (A service process is one holding a Service that has been started with the startService() method)
 * Cached process (These processes often hold one or more Activity instances that are not currently visible to the user, the onStop() method has been called and returned)
+
+### Doze mode
+Ограничивает возможность приложух аксесить нетворк, cpu, alarm manager, во время того как устройство не используется. Разрешает все работы в определенные короткие периоды времени, время от времени.
+
 ### Pipelines
 * JVM (java -> javac -> .class -> [JVM: classloader -> Java Runtime System -> NativeOS])
 * Dalvik (.java -> javac -> .class -> dex compiler -> .dex -> dexopt -> .0dex -> [DVM: classloader -> Dalvik Runtime System -> NativeOS])
